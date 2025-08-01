@@ -6,5 +6,7 @@
 @layer base {
     .theme-btn-active {
         @apply bg-white dark:bg-slate-800;
+        @import "react-datepicker/dist/react-datepicker.css";
+
     }
 }
